@@ -85,7 +85,7 @@ Available = On-Hand - Reserved
 | Language | Java 21 |
 | Framework | Spring Boot 3.x |
 | Security | Spring Security, JWT |
-| Persistence | Spring Data JPA, PostgreSQL |
+| Persistence | Spring Data JPA, MySQL|
 | Migrations | Flyway |
 | API Docs | springdoc-openapi (Swagger UI) |
 | Testing | JUnit 5, Mockito, AssertJ, Testcontainers, ArchUnit |
